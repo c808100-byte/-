@@ -1,0 +1,268 @@
+{
+  "entities": {
+    "UserWorkspace": {
+      "title": "UserWorkspace",
+      "description": "Wholesale ledger workspace settings, layout preferences, and opening balances for a shop owner.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "shopName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "ownerName": { "type": "string", "maxLength": 80 },
+        "companyPhone": { "type": "string", "maxLength": 30 },
+        "currency": { "type": "string", "minLength": 1, "maxLength": 10 },
+        "showCurrencySymbol": { "type": "boolean" },
+        "lowStockThreshold": { "type": "number" },
+        "cashOpening": { "type": "number" },
+        "bankOpening": { "type": "number" },
+        "walletOpening": { "type": "number" },
+        "jawwalOpening": { "type": "number" },
+        "homeOrder": { "type": "string", "maxLength": 200 },
+        "hiddenSections": { "type": "string", "maxLength": 200 },
+        "themeMode": { "type": "string", "enum": ["light", "dark", "auto"] },
+        "accentColor": { "type": "string", "maxLength": 20 },
+        "invoiceTemplate": { "type": "string", "enum": ["classic", "minimal", "executive"] },
+        "invoiceFooter": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "shopName",
+        "ownerName",
+        "companyPhone",
+        "currency",
+        "showCurrencySymbol",
+        "lowStockThreshold",
+        "cashOpening",
+        "bankOpening",
+        "walletOpening",
+        "jawwalOpening",
+        "homeOrder",
+        "hiddenSections",
+        "themeMode",
+        "accentColor",
+        "invoiceTemplate",
+        "invoiceFooter",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Wholesale inventory product item.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "unit": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "sku": { "type": "string", "maxLength": 60 },
+        "costPrice": { "type": "number" },
+        "sellPrice": { "type": "number" },
+        "stock": { "type": "number" },
+        "minStock": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "unit", "sku", "costPrice", "sellPrice", "stock", "minStock", "createdAt", "updatedAt"]
+    },
+    "Customer": {
+      "title": "Customer",
+      "description": "Wholesale customer account and receivables balance.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "debt": { "type": "number" },
+        "note": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "phone", "debt", "note", "createdAt", "updatedAt"]
+    },
+    "Supplier": {
+      "title": "Supplier",
+      "description": "Wholesale merchant or supplier account and payables balance.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "debt": { "type": "number" },
+        "note": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "phone", "debt", "note", "createdAt", "updatedAt"]
+    },
+    "Sale": {
+      "title": "Sale",
+      "description": "Completed wholesale sales invoice.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "invoiceNumber": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "customerId": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "receiverName": { "type": "string", "maxLength": 80 },
+        "method": { "type": "string", "enum": ["cash", "bank", "wallet", "jawwal", "debt"] },
+        "total": { "type": "number" },
+        "totalCost": { "type": "number" },
+        "itemsCount": { "type": "number" },
+        "itemsSummary": { "type": "string", "maxLength": 500 },
+        "dateKey": { "type": "string", "minLength": 10, "maxLength": 10 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "invoiceNumber", "customerId", "customerName", "receiverName", "method", "total", "totalCost", "itemsCount", "itemsSummary", "dateKey", "createdAt"]
+    },
+    "Purchase": {
+      "title": "Purchase",
+      "description": "Completed wholesale purchase invoice from a supplier.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "invoiceNumber": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "supplierId": { "type": "string", "maxLength": 128 },
+        "supplierName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "method": { "type": "string", "enum": ["cash", "bank", "wallet", "jawwal", "debt"] },
+        "total": { "type": "number" },
+        "itemsCount": { "type": "number" },
+        "itemsSummary": { "type": "string", "maxLength": 500 },
+        "dateKey": { "type": "string", "minLength": 10, "maxLength": 10 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "invoiceNumber", "supplierId", "supplierName", "method", "total", "itemsCount", "itemsSummary", "dateKey", "createdAt"]
+    },
+    "Expense": {
+      "title": "Expense",
+      "description": "Operational business expense record.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "category": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "receiverName": { "type": "string", "maxLength": 80 },
+        "method": { "type": "string", "enum": ["cash", "bank", "wallet", "jawwal"] },
+        "amount": { "type": "number" },
+        "note": { "type": "string", "maxLength": 300 },
+        "dateKey": { "type": "string", "minLength": 10, "maxLength": 10 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "category", "receiverName", "method", "amount", "note", "dateKey", "createdAt"]
+    },
+    "Payment": {
+      "title": "Payment",
+      "description": "Debt settlement payment received from customer or paid to supplier.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "partyType": { "type": "string", "enum": ["customer", "supplier"] },
+        "partyId": { "type": "string", "maxLength": 128 },
+        "partyName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "receiverName": { "type": "string", "maxLength": 80 },
+        "method": { "type": "string", "enum": ["cash", "bank", "wallet", "jawwal"] },
+        "amount": { "type": "number" },
+        "note": { "type": "string", "maxLength": 300 },
+        "dateKey": { "type": "string", "minLength": 10, "maxLength": 10 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "partyType", "partyId", "partyName", "receiverName", "method", "amount", "note", "dateKey", "createdAt"]
+    },
+    "DebtReminder": {
+      "title": "DebtReminder",
+      "description": "Scheduled debt collection reminder for a customer.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "customerId": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "customerPhone": { "type": "string", "maxLength": 30 },
+        "dueDate": { "type": "string", "minLength": 10, "maxLength": 10 },
+        "dueTime": { "type": "string", "minLength": 5, "maxLength": 5 },
+        "amount": { "type": "number" },
+        "note": { "type": "string", "maxLength": 300 },
+        "status": { "type": "string", "enum": ["pending", "done"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "customerId", "customerName", "customerPhone", "dueDate", "dueTime", "amount", "note", "status", "createdAt", "updatedAt"]
+    },
+    "AppLicensingConfig": {
+      "title": "AppLicensingConfig",
+      "description": "Public sales and trial configuration controlled exclusively by the application owner admin.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "price": { "type": "number" },
+        "currency": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "whatsapp": { "type": "string", "maxLength": 30 },
+        "trialMode": { "type": "string", "enum": ["customers", "days", "none"] },
+        "maxCustomers": { "type": "number" },
+        "trialDays": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "price", "currency", "whatsapp", "trialMode", "maxCustomers", "trialDays", "updatedAt"]
+    },
+    "ActivationCode": {
+      "title": "ActivationCode",
+      "description": "Single-use device-bound activation code generated by the application owner admin.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "code": { "type": "string", "minLength": 8, "maxLength": 32 },
+        "deviceId": { "type": "string", "minLength": 8, "maxLength": 32 },
+        "used": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "activatedAt": { "type": "string", "format": "date-time" },
+        "activatedByUid": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["ownerId", "code", "deviceId", "used", "createdAt", "activatedAt", "activatedByUid"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserWorkspace" },
+      "description": "Workspace configuration and opening balances owned by the authenticated user."
+    },
+    "/users/{userId}/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Inventory products belonging to the authenticated user."
+    },
+    "/users/{userId}/customers/{customerId}": {
+      "schema": { "$ref": "#/entities/Customer" },
+      "description": "Customer accounts belonging to the authenticated user."
+    },
+    "/users/{userId}/suppliers/{supplierId}": {
+      "schema": { "$ref": "#/entities/Supplier" },
+      "description": "Supplier accounts belonging to the authenticated user."
+    },
+    "/users/{userId}/sales/{saleId}": {
+      "schema": { "$ref": "#/entities/Sale" },
+      "description": "Sales invoices belonging to the authenticated user."
+    },
+    "/users/{userId}/purchases/{purchaseId}": {
+      "schema": { "$ref": "#/entities/Purchase" },
+      "description": "Purchase invoices belonging to the authenticated user."
+    },
+    "/users/{userId}/expenses/{expenseId}": {
+      "schema": { "$ref": "#/entities/Expense" },
+      "description": "Business expenses belonging to the authenticated user."
+    },
+    "/users/{userId}/payments/{paymentId}": {
+      "schema": { "$ref": "#/entities/Payment" },
+      "description": "Debt settlement payments belonging to the authenticated user."
+    },
+    "/users/{userId}/reminders/{reminderId}": {
+      "schema": { "$ref": "#/entities/DebtReminder" },
+      "description": "Scheduled debt collection reminders belonging to the authenticated user."
+    },
+    "/app_config/{configId}": {
+      "schema": { "$ref": "#/entities/AppLicensingConfig" },
+      "description": "Global trial and activation sales settings configured by the owner admin."
+    },
+    "/activation_codes/{codeId}": {
+      "schema": { "$ref": "#/entities/ActivationCode" },
+      "description": "Single-use activation codes issued by the owner admin for specific device IDs."
+    }
+  }
+}

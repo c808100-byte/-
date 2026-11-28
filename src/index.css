@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: 'Tajawal', 'Segoe UI', Tahoma, system-ui, sans-serif;
+    background-color: #f5f2eb;
+    color: #162a28;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html.dark {
+    background-color: #0e1014;
+    color: #f3f4f6;
+  }
+
+  body {
+    margin: 0;
+    background-color: #f5f2eb;
+    color: #162a28;
+    font-family: 'Tajawal', 'Segoe UI', Tahoma, system-ui, sans-serif;
+  }
+
+  html.dark body {
+    background-color: #0e1014;
+    color: #f3f4f6;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pinShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+
+.animate-shake {
+  animation: pinShake 0.35s ease-in-out;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .pdf-modal-root {
+    position: static !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    display: block !important;
+  }
+  .pdf-modal-box {
+    position: static !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    width: 100% !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+  .pdf-scroll-area {
+    overflow: visible !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+  .pdf-scale-frame {
+    width: 100% !important;
+    height: auto !important;
+    position: static !important;
+    margin: 0 !important;
+  }
+  .pdf-print-sheet {
+    position: static !important;
+    transform: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: auto !important;
+  }
+}

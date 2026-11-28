@@ -1,0 +1,6 @@
+{
+  "name": "دفتر الجملة",
+  "description": "تطبيق محاسبة ونقطة بيع لتجار الجملة لمتابعة المبيعات والمشتريات والمخزن وديون الزبائن والتجار وأرصدة طرق الدفع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
