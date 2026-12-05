@@ -1,0 +1,2310 @@
+{
+  "shop": "شركة الرمال لتجارة الأحذية",
+  "ownerName": "ابوياسين",
+  "phone": "0598083037",
+  "cur": "₪",
+  "cash0": 0,
+  "jawwal0": 0,
+  "wallet0": 0,
+  "bank0": 0,
+  "lowStockDefault": 5,
+  "ownerPin": "8080",
+  "loginRequired": true,
+  "ownerUsername": "Agx",
+  "ownerPassword": "8080",
+  "ownerRecoveryEmail": "agx808@gmail.com",
+  "role": "owner",
+  "user": "ابوياسين",
+  "theme": "auto",
+  "themeColor": "teal",
+  "fontSize": "large",
+  "soundEnabled": true,
+  "overdueAlertEnabled": false,
+  "overdueAlertDays": 7,
+  "expiryAlertEnabled": false,
+  "expiryAlertDays": 7,
+  "homeLayout": [
+    {
+      "id": "kpis",
+      "visible": true
+    },
+    {
+      "id": "quickSale",
+      "visible": true
+    },
+    {
+      "id": "suppliersStrip",
+      "visible": true
+    },
+    {
+      "id": "alerts",
+      "visible": true
+    },
+    {
+      "id": "chartAndBreakdown",
+      "visible": false
+    },
+    {
+      "id": "recentSales",
+      "visible": true
+    }
+  ],
+  "menuLayout": [
+    {
+      "id": "items",
+      "visible": true
+    },
+    {
+      "id": "customers",
+      "visible": true
+    },
+    {
+      "id": "suppliers",
+      "visible": true
+    },
+    {
+      "id": "reports",
+      "visible": true
+    }
+  ],
+  "receivers": [
+    "الكاشير"
+  ],
+  "perms": {
+    "items": false,
+    "reports": false,
+    "debts": true,
+    "expenses": false,
+    "profit": false,
+    "cash": false,
+    "suppliers": false
+  },
+  "products": [
+    {
+      "stock": 777,
+      "price": 50,
+      "id": 81,
+      "lowStockAt": 5,
+      "cost": 40,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796314875,
+        "nanoseconds": 496000000
+      },
+      "name": "بوت حريمي",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796318323,
+        "nanoseconds": 2000000
+      }
+    },
+    {
+      "id": 82,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796314965,
+        "nanoseconds": 736000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "cost": 50,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796314965,
+        "nanoseconds": 736000000
+      },
+      "lowStockAt": 5,
+      "name": "بوت حسين",
+      "price": 60,
+      "stock": 167
+    },
+    {
+      "price": 70,
+      "stock": 130,
+      "lowStockAt": 5,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315016,
+        "nanoseconds": 207000000
+      },
+      "cost": 60,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796318328,
+        "nanoseconds": 783000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "name": "حريمي تركي",
+      "id": 83
+    },
+    {
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315047,
+        "nanoseconds": 558000000
+      },
+      "id": 84,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315047,
+        "nanoseconds": 558000000
+      },
+      "price": 70,
+      "stock": 32,
+      "cost": 55,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "name": "كعب داخلي جديد",
+      "lowStockAt": 5
+    },
+    {
+      "stock": 397,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796318470,
+        "nanoseconds": 588000000
+      },
+      "price": 50,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315083,
+        "nanoseconds": 793000000
+      },
+      "cost": 40,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "lowStockAt": 5,
+      "id": 85,
+      "name": "بوت اطفال"
+    },
+    {
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "name": "بوت رجالي جديد",
+      "price": 100,
+      "stock": 424,
+      "lowStockAt": 5,
+      "id": 86,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315113,
+        "nanoseconds": 301000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315113,
+        "nanoseconds": 301000000
+      },
+      "cost": 70
+    },
+    {
+      "name": "بوت رجالي قديم",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315158,
+        "nanoseconds": 469000000
+      },
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315158,
+        "nanoseconds": 469000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 87,
+      "lowStockAt": 5,
+      "price": 70,
+      "stock": 74,
+      "cost": 50
+    },
+    {
+      "name": "بستار رجالي",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "cost": 110,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315348,
+        "nanoseconds": 978000000
+      },
+      "lowStockAt": 5,
+      "price": 130,
+      "id": 88,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796321171,
+        "nanoseconds": 839000000
+      },
+      "stock": 5
+    },
+    {
+      "name": "بوتين حريمي",
+      "lowStockAt": 5,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315383,
+        "nanoseconds": 545000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315383,
+        "nanoseconds": 545000000
+      },
+      "price": 80,
+      "stock": 103,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 89,
+      "cost": 65
+    },
+    {
+      "price": 80,
+      "stock": 9,
+      "name": "كندرة رجالي",
+      "id": 90,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315420,
+        "nanoseconds": 460000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315420,
+        "nanoseconds": 460000000
+      },
+      "cost": 70,
+      "lowStockAt": 5
+    },
+    {
+      "price": 80,
+      "stock": 6,
+      "name": "كندرة حريمي",
+      "id": 91,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "lowStockAt": 5,
+      "cost": 70,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315483,
+        "nanoseconds": 874000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315483,
+        "nanoseconds": 874000000
+      }
+    },
+    {
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "lowStockAt": 5,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315520,
+        "nanoseconds": 793000000
+      },
+      "id": 92,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315520,
+        "nanoseconds": 793000000
+      },
+      "cost": 18,
+      "name": "كوتشة اطفال",
+      "price": 25,
+      "stock": 42
+    },
+    {
+      "cost": 40,
+      "id": 93,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315550,
+        "nanoseconds": 512000000
+      },
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315550,
+        "nanoseconds": 512000000
+      },
+      "lowStockAt": 5,
+      "price": 50,
+      "stock": 14,
+      "name": "كعب داخلي سوري"
+    },
+    {
+      "id": 94,
+      "name": "شبشب حريمي بلاستيك",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315582,
+        "nanoseconds": 190000000
+      },
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315582,
+        "nanoseconds": 190000000
+      },
+      "lowStockAt": 5,
+      "price": 20,
+      "stock": 319,
+      "cost": 15,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "lowStockAt": 5,
+      "price": 25,
+      "stock": 33,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315618,
+        "nanoseconds": 96000000
+      },
+      "cost": 18,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315618,
+        "nanoseconds": 96000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 95,
+      "name": "شبشب رجالي تركي"
+    },
+    {
+      "name": "شبشب ولادي مصري",
+      "cost": 10,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "price": 15,
+      "stock": 24,
+      "id": 96,
+      "lowStockAt": 5,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315659,
+        "nanoseconds": 493000000
+      },
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315659,
+        "nanoseconds": 493000000
+      }
+    },
+    {
+      "cost": 70,
+      "id": 97,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315691,
+        "nanoseconds": 978000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315691,
+        "nanoseconds": 978000000
+      },
+      "price": 80,
+      "stock": 35,
+      "lowStockAt": 5,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "name": "شبشب رويال"
+    },
+    {
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "cost": 70,
+      "id": 98,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315726,
+        "nanoseconds": 288000000
+      },
+      "name": "شبشب نبيل رجالي",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315726,
+        "nanoseconds": 288000000
+      },
+      "lowStockAt": 5,
+      "price": 80,
+      "stock": 34
+    },
+    {
+      "price": 50,
+      "stock": 50,
+      "id": 99,
+      "cost": 40,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "name": "كوتشي حريمي",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315804,
+        "nanoseconds": 731000000
+      },
+      "lowStockAt": 5,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315804,
+        "nanoseconds": 731000000
+      }
+    },
+    {
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315839,
+        "nanoseconds": 924000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315839,
+        "nanoseconds": 924000000
+      },
+      "price": 50,
+      "stock": 44,
+      "name": "شبشب اطفال نبيل",
+      "id": 100,
+      "cost": 40,
+      "lowStockAt": 5
+    },
+    {
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "price": 45,
+      "stock": 7,
+      "cost": 38,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315880,
+        "nanoseconds": 721000000
+      },
+      "id": 101,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315880,
+        "nanoseconds": 721000000
+      },
+      "lowStockAt": 5,
+      "name": "شبشب ضفة بونتبلو"
+    },
+    {
+      "cost": 45,
+      "lowStockAt": 5,
+      "id": 102,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315931,
+        "nanoseconds": 214000000
+      },
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315931,
+        "nanoseconds": 214000000
+      },
+      "price": 50,
+      "stock": 7,
+      "name": "صندل ضفة اطفال",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "price": 80,
+      "stock": 16,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "name": "صندل نبيل رجالي",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315976,
+        "nanoseconds": 227000000
+      },
+      "lowStockAt": 5,
+      "id": 103,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796315976,
+        "nanoseconds": 227000000
+      },
+      "cost": 70
+    },
+    {
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796316014,
+        "nanoseconds": 360000000
+      },
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796316014,
+        "nanoseconds": 360000000
+      },
+      "price": 130,
+      "stock": 6,
+      "id": 104,
+      "cost": 110,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "name": "صندل نبولي رجالي",
+      "lowStockAt": 5
+    },
+    {
+      "price": 50,
+      "cost": 30,
+      "lowStockAt": 5,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796316560,
+        "nanoseconds": 646000000
+      },
+      "name": "بسطار بناتي",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796316425,
+        "nanoseconds": 618000000
+      },
+      "stock": 51,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 105
+    }
+  ],
+  "customers": [],
+  "suppliers": [
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796203882,
+        "nanoseconds": 877000000
+      },
+      "since": 1796203881670,
+      "name": "تا",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796203882,
+        "nanoseconds": 877000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "balance": 0,
+      "id": 40,
+      "note": "",
+      "open": 0,
+      "phone": ""
+    }
+  ],
+  "supplierTxs": [],
+  "stocktakes": [
+    {
+      "ts": 1796320897877,
+      "changedCount": 0,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796320899,
+        "nanoseconds": 442000000
+      },
+      "diffValue": 0,
+      "items": [
+        {
+          "systemQty": 777,
+          "diffQty": 0,
+          "name": "بوت حريمي",
+          "cost": 40,
+          "productId": 81,
+          "actualQty": 777
+        },
+        {
+          "systemQty": 167,
+          "diffQty": 0,
+          "productId": 82,
+          "actualQty": 167,
+          "cost": 50,
+          "name": "بوت حسين"
+        },
+        {
+          "name": "حريمي تركي",
+          "systemQty": 130,
+          "cost": 60,
+          "productId": 83,
+          "actualQty": 130,
+          "diffQty": 0
+        },
+        {
+          "productId": 84,
+          "cost": 55,
+          "actualQty": 32,
+          "name": "كعب داخلي جديد",
+          "systemQty": 32,
+          "diffQty": 0
+        },
+        {
+          "productId": 85,
+          "actualQty": 397,
+          "diffQty": 0,
+          "systemQty": 397,
+          "cost": 40,
+          "name": "بوت اطفال"
+        },
+        {
+          "productId": 86,
+          "actualQty": 424,
+          "cost": 70,
+          "systemQty": 424,
+          "name": "بوت رجالي جديد",
+          "diffQty": 0
+        },
+        {
+          "productId": 87,
+          "diffQty": 0,
+          "actualQty": 74,
+          "name": "بوت رجالي قديم",
+          "cost": 50,
+          "systemQty": 74
+        },
+        {
+          "productId": 88,
+          "actualQty": 5,
+          "systemQty": 5,
+          "diffQty": 0,
+          "cost": 110,
+          "name": "بستار رجالي"
+        },
+        {
+          "productId": 89,
+          "actualQty": 103,
+          "systemQty": 103,
+          "diffQty": 0,
+          "name": "بوتين حريمي",
+          "cost": 65
+        },
+        {
+          "productId": 90,
+          "actualQty": 9,
+          "diffQty": 0,
+          "systemQty": 9,
+          "cost": 70,
+          "name": "كندرة رجالي"
+        },
+        {
+          "productId": 91,
+          "actualQty": 6,
+          "diffQty": 0,
+          "name": "كندرة حريمي",
+          "cost": 70,
+          "systemQty": 6
+        },
+        {
+          "cost": 18,
+          "systemQty": 42,
+          "name": "كوتشة اطفال",
+          "diffQty": 0,
+          "productId": 92,
+          "actualQty": 42
+        },
+        {
+          "systemQty": 14,
+          "cost": 40,
+          "diffQty": 0,
+          "name": "كعب داخلي سوري",
+          "productId": 93,
+          "actualQty": 14
+        },
+        {
+          "diffQty": 0,
+          "systemQty": 319,
+          "name": "شبشب حريمي بلاستيك",
+          "cost": 15,
+          "productId": 94,
+          "actualQty": 319
+        },
+        {
+          "productId": 95,
+          "actualQty": 33,
+          "diffQty": 0,
+          "name": "شبشب رجالي تركي",
+          "cost": 18,
+          "systemQty": 33
+        },
+        {
+          "cost": 10,
+          "name": "شبشب ولادي مصري",
+          "systemQty": 24,
+          "diffQty": 0,
+          "productId": 96,
+          "actualQty": 24
+        },
+        {
+          "name": "شبشب رويال",
+          "systemQty": 35,
+          "cost": 70,
+          "productId": 97,
+          "actualQty": 35,
+          "diffQty": 0
+        },
+        {
+          "productId": 98,
+          "actualQty": 34,
+          "name": "شبشب نبيل رجالي",
+          "cost": 70,
+          "diffQty": 0,
+          "systemQty": 34
+        },
+        {
+          "systemQty": 50,
+          "name": "كوتشي حريمي",
+          "cost": 40,
+          "diffQty": 0,
+          "productId": 99,
+          "actualQty": 50
+        },
+        {
+          "productId": 100,
+          "diffQty": 0,
+          "actualQty": 44,
+          "systemQty": 44,
+          "name": "شبشب اطفال نبيل",
+          "cost": 40
+        },
+        {
+          "productId": 101,
+          "actualQty": 7,
+          "name": "شبشب ضفة بونتبلو",
+          "cost": 38,
+          "diffQty": 0,
+          "systemQty": 7
+        },
+        {
+          "productId": 102,
+          "actualQty": 7,
+          "cost": 45,
+          "name": "صندل ضفة اطفال",
+          "diffQty": 0,
+          "systemQty": 7
+        },
+        {
+          "systemQty": 16,
+          "diffQty": 0,
+          "name": "صندل نبيل رجالي",
+          "cost": 70,
+          "productId": 103,
+          "actualQty": 16
+        },
+        {
+          "cost": 110,
+          "name": "صندل نبولي رجالي",
+          "productId": 104,
+          "actualQty": 6,
+          "systemQty": 6,
+          "diffQty": 0
+        },
+        {
+          "productId": 105,
+          "actualQty": 51,
+          "cost": 30,
+          "name": "بسطار بناتي",
+          "diffQty": 0,
+          "systemQty": 51
+        }
+      ],
+      "by": "ابوياسين",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796320899,
+        "nanoseconds": 442000000
+      },
+      "totalItems": 25,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 107,
+      "diffQty": 0,
+      "note": "جرد المحل 1-12-2026"
+    }
+  ],
+  "workers": [
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984748,
+        "nanoseconds": 700000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984748,
+        "nanoseconds": 700000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "password": "1234",
+      "username": "كاشير",
+      "id": 2,
+      "active": true,
+      "pin": "0000",
+      "perms": {
+        "items": false,
+        "reports": false,
+        "debts": true,
+        "expenses": true,
+        "profit": false,
+        "cash": true,
+        "suppliers": false
+      },
+      "name": "كاشير"
+    }
+  ],
+  "expenses": [
+    {
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "category": "عام",
+      "amount": 30,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796208799,
+        "nanoseconds": 556000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795988356,
+        "nanoseconds": 856000000
+      },
+      "ts": 1793569155000,
+      "title": "اكل",
+      "method": "bank",
+      "id": 26,
+      "by": "ابوياسين"
+    },
+    {
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795988450,
+        "nanoseconds": 602000000
+      },
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796208795,
+        "nanoseconds": 310000000
+      },
+      "method": "bank",
+      "title": "انترنت",
+      "by": "ابوياسين",
+      "id": 28,
+      "amount": 120,
+      "category": "عام",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "ts": 1793569249000
+    },
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796208790,
+        "nanoseconds": 797000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795988471,
+        "nanoseconds": 802000000
+      },
+      "by": "ابوياسين",
+      "id": 29,
+      "ts": 1793655670000,
+      "amount": 30,
+      "category": "عام",
+      "title": "اكل",
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "category": "عام",
+      "id": 30,
+      "amount": 30,
+      "by": "ابوياسين",
+      "title": "اكل",
+      "ts": 1793742086000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796208787,
+        "nanoseconds": 45000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795988487,
+        "nanoseconds": 571000000
+      }
+    },
+    {
+      "note": "سامح",
+      "method": "bank",
+      "id": 32,
+      "category": "عام",
+      "title": "رواتب",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795988594,
+        "nanoseconds": 538000000
+      },
+      "ts": 1793914993000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "amount": 300,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312117,
+        "nanoseconds": 940000000
+      },
+      "by": "ابوياسين"
+    },
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796208783,
+        "nanoseconds": 507000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795988694,
+        "nanoseconds": 100000000
+      },
+      "id": 33,
+      "by": "ابوياسين",
+      "ts": 1793828693000,
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "title": "شرنق",
+      "amount": 120,
+      "category": "عام"
+    },
+    {
+      "amount": 208,
+      "id": 34,
+      "ts": 1793915136000,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795988737,
+        "nanoseconds": 634000000
+      },
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312110,
+        "nanoseconds": 832000000
+      },
+      "note": "ياسين",
+      "title": "رواتب",
+      "by": "ابوياسين",
+      "category": "عام"
+    },
+    {
+      "title": "رواتب",
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312183,
+        "nanoseconds": 859000000
+      },
+      "note": "عمران",
+      "by": "ابوياسين",
+      "amount": 250,
+      "category": "عام",
+      "id": 43,
+      "ts": 1793892895000,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312096,
+        "nanoseconds": 610000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "title": "مرجع",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312139,
+        "nanoseconds": 531000000
+      },
+      "id": 44,
+      "ts": 1793892938000,
+      "category": "عام",
+      "amount": 15,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312390,
+        "nanoseconds": 737000000
+      },
+      "by": "ابوياسين"
+    },
+    {
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312152,
+        "nanoseconds": 338000000
+      },
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 45,
+      "title": "اكل",
+      "ts": 1793892951000,
+      "category": "عام",
+      "amount": 30,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312386,
+        "nanoseconds": 905000000
+      },
+      "by": "ابوياسين"
+    },
+    {
+      "title": "اكل",
+      "category": "عام",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312263,
+        "nanoseconds": 493000000
+      },
+      "by": "ابوياسين",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "note": "وقهوة",
+      "method": "bank",
+      "ts": 1794152262000,
+      "id": 46,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312380,
+        "nanoseconds": 185000000
+      },
+      "amount": 29
+    },
+    {
+      "amount": 20,
+      "category": "عام",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312375,
+        "nanoseconds": 752000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "by": "ابوياسين",
+      "method": "bank",
+      "id": 47,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312293,
+        "nanoseconds": 606000000
+      },
+      "ts": 1794238692000,
+      "title": "اكل"
+    },
+    {
+      "by": "ابوياسين",
+      "category": "عام",
+      "amount": 20,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312372,
+        "nanoseconds": 528000000
+      },
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "title": "اكل",
+      "ts": 1794325104000,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312305,
+        "nanoseconds": 471000000
+      },
+      "id": 48
+    },
+    {
+      "id": 49,
+      "ts": 1794411513000,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312314,
+        "nanoseconds": 567000000
+      },
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312367,
+        "nanoseconds": 548000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "title": "اكل",
+      "amount": 20,
+      "method": "bank",
+      "by": "ابوياسين",
+      "category": "عام"
+    },
+    {
+      "by": "ابوياسين",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312340,
+        "nanoseconds": 311000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "method": "bank",
+      "title": "رواتب",
+      "amount": 208,
+      "category": "عام",
+      "ts": 1794411539000,
+      "id": 50,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312363,
+        "nanoseconds": 348000000
+      }
+    },
+    {
+      "ts": 1794411556000,
+      "amount": 208,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312357,
+        "nanoseconds": 143000000
+      },
+      "method": "bank",
+      "id": 51,
+      "category": "عام",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312357,
+        "nanoseconds": 143000000
+      },
+      "by": "ابوياسين",
+      "title": "رواتب",
+      "note": "ياسين",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312596,
+        "nanoseconds": 986000000
+      },
+      "category": "عام",
+      "id": 52,
+      "amount": 20,
+      "method": "bank",
+      "title": "اكل",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312551,
+        "nanoseconds": 814000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "by": "ابوياسين",
+      "ts": 1794498149000
+    },
+    {
+      "method": "bank",
+      "id": 53,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312568,
+        "nanoseconds": 595000000
+      },
+      "category": "عام",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312568,
+        "nanoseconds": 595000000
+      },
+      "title": "اكل",
+      "amount": 20,
+      "by": "ابوياسين",
+      "ts": 1794670967000
+    },
+    {
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312615,
+        "nanoseconds": 220000000
+      },
+      "id": 54,
+      "title": "اكل",
+      "category": "عام",
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "amount": 20,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312615,
+        "nanoseconds": 220000000
+      },
+      "by": "ابوياسين",
+      "ts": 1794757414000
+    },
+    {
+      "id": 55,
+      "category": "عام",
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312637,
+        "nanoseconds": 174000000
+      },
+      "by": "ابوياسين",
+      "ts": 1794843836000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "title": "اكل",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312637,
+        "nanoseconds": 174000000
+      },
+      "amount": 20
+    },
+    {
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312691,
+        "nanoseconds": 773000000
+      },
+      "by": "ابوياسين",
+      "ts": 1794930290000,
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796314382,
+        "nanoseconds": 812000000
+      },
+      "category": "عام",
+      "title": "اكل",
+      "note": "وقهوة",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 56,
+      "amount": 43
+    },
+    {
+      "ts": 1795103138000,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312739,
+        "nanoseconds": 672000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313354,
+        "nanoseconds": 501000000
+      },
+      "note": "عمران و ياسين",
+      "category": "عام",
+      "method": "bank",
+      "by": "ابوياسين",
+      "title": "رواتب",
+      "id": 57,
+      "amount": 500
+    },
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312781,
+        "nanoseconds": 69000000
+      },
+      "amount": 20,
+      "title": "اكل",
+      "id": 58,
+      "category": "عام",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "method": "bank",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312781,
+        "nanoseconds": 69000000
+      },
+      "by": "ابوياسين",
+      "ts": 1795016780000
+    },
+    {
+      "ts": 1795103192000,
+      "by": "ابوياسين",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312793,
+        "nanoseconds": 545000000
+      },
+      "method": "bank",
+      "title": "اكل",
+      "id": 59,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312793,
+        "nanoseconds": 545000000
+      },
+      "category": "عام",
+      "amount": 20
+    },
+    {
+      "amount": 22,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312825,
+        "nanoseconds": 286000000
+      },
+      "title": "اكل",
+      "by": "ابوياسين",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "ts": 1795276024000,
+      "category": "عام",
+      "method": "bank",
+      "id": 60,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312825,
+        "nanoseconds": 286000000
+      }
+    },
+    {
+      "id": 61,
+      "amount": 50,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312855,
+        "nanoseconds": 22000000
+      },
+      "title": "مرجع",
+      "category": "عام",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312855,
+        "nanoseconds": 22000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "by": "ابوياسين",
+      "ts": 1795276054000,
+      "method": "bank"
+    },
+    {
+      "id": 62,
+      "amount": 20,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312882,
+        "nanoseconds": 534000000
+      },
+      "title": "اكل",
+      "category": "عام",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "by": "ابوياسين",
+      "ts": 1795448881000,
+      "method": "bank",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312882,
+        "nanoseconds": 534000000
+      }
+    },
+    {
+      "amount": 20,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312895,
+        "nanoseconds": 138000000
+      },
+      "title": "اكل",
+      "id": 63,
+      "category": "عام",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312895,
+        "nanoseconds": 138000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "by": "ابوياسين",
+      "ts": 1795535294000,
+      "method": "bank"
+    },
+    {
+      "by": "ابوياسين",
+      "ts": 1795621716000,
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312917,
+        "nanoseconds": 689000000
+      },
+      "title": "اكل",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312917,
+        "nanoseconds": 689000000
+      },
+      "id": 64,
+      "category": "عام",
+      "amount": 20
+    },
+    {
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "note": "عمران و ياسين",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312969,
+        "nanoseconds": 477000000
+      },
+      "ts": 1795708168000,
+      "by": "ابوياسين",
+      "amount": 480,
+      "id": 65,
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796312969,
+        "nanoseconds": 477000000
+      },
+      "category": "عام",
+      "title": "رواتب"
+    },
+    {
+      "category": "عام",
+      "amount": 20,
+      "ts": 1795881006000,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313007,
+        "nanoseconds": 347000000
+      },
+      "by": "ابوياسين",
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313007,
+        "nanoseconds": 347000000
+      },
+      "title": "اكل",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 66
+    },
+    {
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "ts": 1795967418000,
+      "by": "ابوياسين",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313019,
+        "nanoseconds": 733000000
+      },
+      "amount": 20,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313019,
+        "nanoseconds": 733000000
+      },
+      "id": 67,
+      "method": "bank",
+      "title": "اكل",
+      "category": "عام"
+    },
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313038,
+        "nanoseconds": 531000000
+      },
+      "category": "عام",
+      "title": "اكل",
+      "by": "ابوياسين",
+      "ts": 1796053837000,
+      "method": "bank",
+      "amount": 20,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 68,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313038,
+        "nanoseconds": 531000000
+      }
+    },
+    {
+      "id": 69,
+      "method": "bank",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313411,
+        "nanoseconds": 423000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "ts": 1795708610000,
+      "title": "اكل",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313411,
+        "nanoseconds": 423000000
+      },
+      "by": "ابوياسين",
+      "amount": 20,
+      "category": "عام"
+    }
+  ],
+  "payments": [],
+  "debtAdds": [],
+  "transfers": [],
+  "sales": [
+    {
+      "voided": false,
+      "ts": 1793565481000,
+      "subtotal": 685,
+      "items": [
+        {
+          "name": "مبيعات سريعة",
+          "price": 685,
+          "cost": 0,
+          "qty": 1,
+          "id": 0
+        }
+      ],
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984748,
+        "nanoseconds": 991000000
+      },
+      "id": 1,
+      "discount": 0,
+      "costTotal": 0,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "method": "bank",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984748,
+        "nanoseconds": 991000000
+      },
+      "by": "ابوياسين",
+      "total": 685
+    },
+    {
+      "discount": 0,
+      "id": 2,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984749,
+        "nanoseconds": 253000000
+      },
+      "method": "bank",
+      "ts": 1793651931000,
+      "items": [
+        {
+          "price": 325,
+          "name": "مبيعات سريعة",
+          "id": 0,
+          "cost": 0,
+          "qty": 1
+        }
+      ],
+      "subtotal": 325,
+      "costTotal": 0,
+      "by": "ابوياسين",
+      "total": 325,
+      "voided": false,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984749,
+        "nanoseconds": 253000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "total": 805,
+      "discount": 0,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984781,
+        "nanoseconds": 823000000
+      },
+      "subtotal": 805,
+      "voided": false,
+      "costTotal": 0,
+      "by": "ابوياسين",
+      "ts": 1793738380000,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984781,
+        "nanoseconds": 823000000
+      },
+      "method": "bank",
+      "items": [
+        {
+          "price": 805,
+          "name": "مبيعات سريعة",
+          "qty": 1,
+          "id": 0,
+          "cost": 0
+        }
+      ],
+      "id": 3,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "items": [
+        {
+          "id": 0,
+          "name": "مبيعات سريعة",
+          "price": 1218,
+          "cost": 0,
+          "qty": 1
+        }
+      ],
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984825,
+        "nanoseconds": 329000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "by": "ابوياسين",
+      "discount": 0,
+      "voided": false,
+      "ts": 1793824824000,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984825,
+        "nanoseconds": 329000000
+      },
+      "subtotal": 1218,
+      "id": 4,
+      "costTotal": 0,
+      "total": 1218
+    },
+    {
+      "total": 1047,
+      "discount": 0,
+      "method": "bank",
+      "costTotal": 0,
+      "by": "ابوياسين",
+      "subtotal": 1047,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984859,
+        "nanoseconds": 916000000
+      },
+      "ts": 1793911258000,
+      "items": [
+        {
+          "cost": 0,
+          "id": 0,
+          "qty": 1,
+          "name": "مبيعات سريعة",
+          "price": 1047
+        }
+      ],
+      "voided": false,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 5,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984859,
+        "nanoseconds": 916000000
+      }
+    },
+    {
+      "subtotal": 635,
+      "total": 635,
+      "method": "bank",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984881,
+        "nanoseconds": 477000000
+      },
+      "by": "ابوياسين",
+      "costTotal": 0,
+      "discount": 0,
+      "ts": 1794170480000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "voided": false,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984881,
+        "nanoseconds": 477000000
+      },
+      "items": [
+        {
+          "cost": 0,
+          "name": "مبيعات سريعة",
+          "qty": 1,
+          "price": 635,
+          "id": 0
+        }
+      ],
+      "id": 6
+    },
+    {
+      "costTotal": 0,
+      "method": "bank",
+      "by": "ابوياسين",
+      "voided": false,
+      "id": 7,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984971,
+        "nanoseconds": 887000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984971,
+        "nanoseconds": 887000000
+      },
+      "subtotal": 820,
+      "discount": 0,
+      "items": [
+        {
+          "cost": 0,
+          "qty": 1,
+          "price": 820,
+          "id": 0,
+          "name": "مبيعات سريعة"
+        }
+      ],
+      "ts": 1794256970000,
+      "total": 820
+    },
+    {
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984989,
+        "nanoseconds": 526000000
+      },
+      "ts": 1794343388000,
+      "method": "bank",
+      "items": [
+        {
+          "qty": 1,
+          "id": 0,
+          "cost": 0,
+          "price": 1045,
+          "name": "مبيعات سريعة"
+        }
+      ],
+      "costTotal": 0,
+      "discount": 0,
+      "total": 1045,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795984989,
+        "nanoseconds": 526000000
+      },
+      "voided": false,
+      "id": 8,
+      "by": "ابوياسين",
+      "subtotal": 1045,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "ts": 1794429803000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "subtotal": 450,
+      "voided": false,
+      "total": 450,
+      "discount": 0,
+      "costTotal": 0,
+      "id": 9,
+      "by": "ابوياسين",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985004,
+        "nanoseconds": 82000000
+      },
+      "items": [
+        {
+          "price": 450,
+          "qty": 1,
+          "cost": 0,
+          "id": 0,
+          "name": "مبيعات سريعة"
+        }
+      ],
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985004,
+        "nanoseconds": 82000000
+      }
+    },
+    {
+      "items": [
+        {
+          "qty": 1,
+          "name": "مبيعات سريعة",
+          "price": 620,
+          "id": 0,
+          "cost": 0
+        }
+      ],
+      "id": 10,
+      "by": "ابوياسين",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "voided": false,
+      "subtotal": 620,
+      "total": 620,
+      "discount": 0,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985026,
+        "nanoseconds": 60000000
+      },
+      "method": "bank",
+      "costTotal": 0,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985026,
+        "nanoseconds": 60000000
+      },
+      "ts": 1794516225000
+    },
+    {
+      "voided": false,
+      "items": [
+        {
+          "id": 0,
+          "name": "مبيعات سريعة",
+          "qty": 1,
+          "price": 1027,
+          "cost": 0
+        }
+      ],
+      "costTotal": 0,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985107,
+        "nanoseconds": 909000000
+      },
+      "id": 11,
+      "by": "ابوياسين",
+      "total": 1027,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985107,
+        "nanoseconds": 909000000
+      },
+      "discount": 0,
+      "ts": 1794689106000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "method": "bank",
+      "subtotal": 1027
+    },
+    {
+      "id": 12,
+      "by": "ابوياسين",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985131,
+        "nanoseconds": 327000000
+      },
+      "costTotal": 0,
+      "discount": 0,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985131,
+        "nanoseconds": 327000000
+      },
+      "voided": false,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "ts": 1794775530000,
+      "total": 370,
+      "subtotal": 370,
+      "method": "bank",
+      "items": [
+        {
+          "price": 370,
+          "qty": 1,
+          "id": 0,
+          "cost": 0,
+          "name": "مبيعات سريعة"
+        }
+      ]
+    },
+    {
+      "method": "bank",
+      "ts": 1794862098000,
+      "subtotal": 670,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "items": [
+        {
+          "id": 0,
+          "qty": 1,
+          "name": "مبيعات سريعة",
+          "cost": 0,
+          "price": 670
+        }
+      ],
+      "total": 670,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985299,
+        "nanoseconds": 137000000
+      },
+      "voided": false,
+      "id": 13,
+      "by": "ابوياسين",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985299,
+        "nanoseconds": 137000000
+      },
+      "costTotal": 0,
+      "discount": 0
+    },
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985361,
+        "nanoseconds": 129000000
+      },
+      "ts": 1794948559000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "voided": false,
+      "costTotal": 0,
+      "subtotal": 638,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985361,
+        "nanoseconds": 129000000
+      },
+      "id": 14,
+      "by": "ابوياسين",
+      "discount": 0,
+      "items": [
+        {
+          "price": 638,
+          "cost": 0,
+          "id": 0,
+          "name": "مبيعات سريعة",
+          "qty": 1
+        }
+      ],
+      "total": 638,
+      "method": "bank"
+    },
+    {
+      "ts": 1795035007000,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985408,
+        "nanoseconds": 638000000
+      },
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985408,
+        "nanoseconds": 638000000
+      },
+      "costTotal": 0,
+      "method": "bank",
+      "discount": 0,
+      "subtotal": 405,
+      "total": 405,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 15,
+      "by": "ابوياسين",
+      "voided": false,
+      "items": [
+        {
+          "qty": 1,
+          "name": "مبيعات سريعة",
+          "id": 0,
+          "cost": 0,
+          "price": 405
+        }
+      ]
+    },
+    {
+      "costTotal": 0,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985449,
+        "nanoseconds": 847000000
+      },
+      "discount": 0,
+      "total": 680,
+      "voided": false,
+      "items": [
+        {
+          "id": 0,
+          "price": 680,
+          "cost": 0,
+          "qty": 1,
+          "name": "مبيعات سريعة"
+        }
+      ],
+      "ts": 1795121448000,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985449,
+        "nanoseconds": 847000000
+      },
+      "id": 16,
+      "by": "ابوياسين",
+      "subtotal": 680,
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "voided": false,
+      "discount": 0,
+      "id": 17,
+      "by": "ابوياسين",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985498,
+        "nanoseconds": 998000000
+      },
+      "method": "bank",
+      "subtotal": 520,
+      "costTotal": 0,
+      "items": [
+        {
+          "cost": 0,
+          "qty": 1,
+          "name": "مبيعات سريعة",
+          "price": 520,
+          "id": 0
+        }
+      ],
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "ts": 1795294298000,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985498,
+        "nanoseconds": 998000000
+      },
+      "total": 520
+    },
+    {
+      "subtotal": 850,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "total": 850,
+      "ts": 1795380743000,
+      "method": "bank",
+      "items": [
+        {
+          "id": 0,
+          "name": "مبيعات سريعة",
+          "qty": 1,
+          "price": 850,
+          "cost": 0
+        }
+      ],
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985544,
+        "nanoseconds": 724000000
+      },
+      "costTotal": 0,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985544,
+        "nanoseconds": 724000000
+      },
+      "discount": 0,
+      "voided": false,
+      "id": 18,
+      "by": "ابوياسين"
+    },
+    {
+      "discount": 0,
+      "items": [
+        {
+          "name": "مبيعات سريعة",
+          "qty": 1,
+          "price": 558,
+          "cost": 0,
+          "id": 0
+        }
+      ],
+      "method": "bank",
+      "total": 558,
+      "ts": 1795467222000,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985623,
+        "nanoseconds": 637000000
+      },
+      "costTotal": 0,
+      "subtotal": 558,
+      "voided": false,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985623,
+        "nanoseconds": 637000000
+      },
+      "id": 19,
+      "by": "ابوياسين",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "subtotal": 685,
+      "method": "bank",
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "id": 20,
+      "by": "ابوياسين",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985645,
+        "nanoseconds": 606000000
+      },
+      "items": [
+        {
+          "qty": 1,
+          "name": "مبيعات سريعة",
+          "price": 685,
+          "id": 0,
+          "cost": 0
+        }
+      ],
+      "voided": false,
+      "total": 685,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985645,
+        "nanoseconds": 606000000
+      },
+      "ts": 1795553644000,
+      "costTotal": 0,
+      "discount": 0
+    },
+    {
+      "subtotal": 910,
+      "ts": 1795640117000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "method": "bank",
+      "total": 910,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985718,
+        "nanoseconds": 406000000
+      },
+      "id": 21,
+      "by": "ابوياسين",
+      "costTotal": 0,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795985718,
+        "nanoseconds": 406000000
+      },
+      "items": [
+        {
+          "qty": 1,
+          "cost": 0,
+          "id": 0,
+          "price": 910,
+          "name": "مبيعات سريعة"
+        }
+      ],
+      "discount": 0,
+      "voided": false
+    },
+    {
+      "subtotal": 1270,
+      "id": 77,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313902,
+        "nanoseconds": 204000000
+      },
+      "voided": false,
+      "costTotal": 0,
+      "ts": 1795709100000,
+      "items": [
+        {
+          "price": 1270,
+          "id": 0,
+          "name": "مبيعات سريعة",
+          "qty": 1,
+          "cost": 0
+        }
+      ],
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "method": "bank",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313902,
+        "nanoseconds": 204000000
+      },
+      "total": 1270,
+      "by": "ابوياسين",
+      "discount": 0
+    },
+    {
+      "method": "bank",
+      "costTotal": 0,
+      "by": "ابوياسين",
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313921,
+        "nanoseconds": 628000000
+      },
+      "discount": 0,
+      "items": [
+        {
+          "qty": 1,
+          "name": "مبيعات سريعة",
+          "id": 0,
+          "price": 885,
+          "cost": 0
+        }
+      ],
+      "subtotal": 885,
+      "voided": false,
+      "id": 78,
+      "total": 885,
+      "ts": 1795881920000,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313921,
+        "nanoseconds": 628000000
+      },
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "by": "ابوياسين",
+      "costTotal": 0,
+      "voided": false,
+      "items": [
+        {
+          "id": 0,
+          "cost": 0,
+          "qty": 1,
+          "price": 555,
+          "name": "مبيعات سريعة"
+        }
+      ],
+      "discount": 0,
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313960,
+        "nanoseconds": 343000000
+      },
+      "subtotal": 555,
+      "ts": 1795968359000,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313960,
+        "nanoseconds": 343000000
+      },
+      "total": 555,
+      "method": "bank",
+      "id": 79,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2"
+    },
+    {
+      "createdAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313978,
+        "nanoseconds": 164000000
+      },
+      "costTotal": 0,
+      "total": 894,
+      "method": "bank",
+      "discount": 0,
+      "by": "ابوياسين",
+      "id": 80,
+      "items": [
+        {
+          "cost": 0,
+          "id": 0,
+          "price": 894,
+          "qty": 1,
+          "name": "مبيعات سريعة"
+        }
+      ],
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1796313978,
+        "nanoseconds": 164000000
+      },
+      "subtotal": 894,
+      "ts": 1796054777000,
+      "ownerUid": "b9LlxF6A62Mh5y4P1uHEK38uhLo2",
+      "voided": false
+    }
+  ],
+  "nid": 108,
+  "ownerEmail": "agx808@gmail.com"
+}
